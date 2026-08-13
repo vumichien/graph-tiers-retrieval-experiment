@@ -1,0 +1,461 @@
+{
+  "by_condition": {
+    "llm-only": {
+      "accuracy": {
+        "hop1": 0.0,
+        "multihop": 0.0,
+        "aggregate": 0.0,
+        "state": 0.1,
+        "ALL": 0.1
+      },
+      "counts": {
+        "hop1": 0,
+        "multihop": 0,
+        "aggregate": 0,
+        "state": 10,
+        "ALL": 10
+      },
+      "mean_answer_prompt_tokens": 427.2,
+      "mean_total_prompt_tokens": 427.2,
+      "planner_fallbacks": 0
+    },
+    "vector": {
+      "accuracy": {
+        "hop1": 0.0,
+        "multihop": 0.0,
+        "aggregate": 0.0,
+        "state": 0.4,
+        "ALL": 0.4
+      },
+      "counts": {
+        "hop1": 0,
+        "multihop": 0,
+        "aggregate": 0,
+        "state": 10,
+        "ALL": 10
+      },
+      "mean_answer_prompt_tokens": 1192.6,
+      "mean_total_prompt_tokens": 1192.6,
+      "planner_fallbacks": 0
+    },
+    "graph-plain": {
+      "accuracy": {
+        "hop1": 0.0,
+        "multihop": 0.0,
+        "aggregate": 0.0,
+        "state": 0.6,
+        "ALL": 0.6
+      },
+      "counts": {
+        "hop1": 0,
+        "multihop": 0,
+        "aggregate": 0,
+        "state": 10,
+        "ALL": 10
+      },
+      "mean_answer_prompt_tokens": 5535.2,
+      "mean_total_prompt_tokens": 5785.4,
+      "planner_fallbacks": 0
+    },
+    "graph-scoped": {
+      "accuracy": {
+        "hop1": 0.0,
+        "multihop": 0.0,
+        "aggregate": 0.0,
+        "state": 0.6,
+        "ALL": 0.6
+      },
+      "counts": {
+        "hop1": 0,
+        "multihop": 0,
+        "aggregate": 0,
+        "state": 10,
+        "ALL": 10
+      },
+      "mean_answer_prompt_tokens": 5352.9,
+      "mean_total_prompt_tokens": 5603.1,
+      "planner_fallbacks": 0
+    },
+    "graph-scoped-noprune": {
+      "accuracy": {
+        "hop1": 0.0,
+        "multihop": 0.0,
+        "aggregate": 0.0,
+        "state": 0.7,
+        "ALL": 0.7
+      },
+      "counts": {
+        "hop1": 0,
+        "multihop": 0,
+        "aggregate": 0,
+        "state": 10,
+        "ALL": 10
+      },
+      "mean_answer_prompt_tokens": 15525.3,
+      "mean_total_prompt_tokens": 15775.5,
+      "planner_fallbacks": 0
+    }
+  },
+  "per_question": {
+    "Q21": {
+      "graph-plain": {
+        "correct": true,
+        "answer": "POL-LATE-V1",
+        "gold": "POL-LATE-V1",
+        "answer_prompt_tokens": 4869
+      },
+      "graph-scoped-noprune": {
+        "correct": true,
+        "answer": "POL-LATE-V1",
+        "gold": "POL-LATE-V1",
+        "answer_prompt_tokens": 19592
+      },
+      "graph-scoped": {
+        "correct": false,
+        "answer": "POL-LATE-V2",
+        "gold": "POL-LATE-V1",
+        "answer_prompt_tokens": 4078
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "POL-late_delivery-V2",
+        "gold": "POL-LATE-V1",
+        "answer_prompt_tokens": 425
+      },
+      "vector": {
+        "correct": true,
+        "answer": "POL-LATE-V1",
+        "gold": "POL-LATE-V1",
+        "answer_prompt_tokens": 1230
+      }
+    },
+    "Q22": {
+      "graph-plain": {
+        "correct": true,
+        "answer": "POL-MISSING-V1",
+        "gold": "POL-MISSING-V1",
+        "answer_prompt_tokens": 2076
+      },
+      "graph-scoped-noprune": {
+        "correct": false,
+        "answer": "POL-MISSING-V2",
+        "gold": "POL-MISSING-V1",
+        "answer_prompt_tokens": 8916
+      },
+      "graph-scoped": {
+        "correct": false,
+        "answer": "POL-MISSING-V2",
+        "gold": "POL-MISSING-V1",
+        "answer_prompt_tokens": 1694
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "POL-REASON-V1",
+        "gold": "POL-MISSING-V1",
+        "answer_prompt_tokens": 416
+      },
+      "vector": {
+        "correct": false,
+        "answer": "None of the provided complaints include CP-002",
+        "gold": "POL-MISSING-V1",
+        "answer_prompt_tokens": 1177
+      }
+    },
+    "Q23": {
+      "graph-plain": {
+        "correct": true,
+        "answer": "No",
+        "gold": "no",
+        "answer_prompt_tokens": 1363
+      },
+      "graph-scoped-noprune": {
+        "correct": true,
+        "answer": "no",
+        "gold": "no",
+        "answer_prompt_tokens": 1390
+      },
+      "graph-scoped": {
+        "correct": true,
+        "answer": "no",
+        "gold": "no",
+        "answer_prompt_tokens": 1390
+      },
+      "llm-only": {
+        "correct": true,
+        "answer": "No",
+        "gold": "no",
+        "answer_prompt_tokens": 419
+      },
+      "vector": {
+        "correct": true,
+        "answer": "No",
+        "gold": "no",
+        "answer_prompt_tokens": 669
+      }
+    },
+    "Q24": {
+      "graph-plain": {
+        "correct": false,
+        "answer": "10",
+        "gold": 12,
+        "answer_prompt_tokens": 891
+      },
+      "graph-scoped-noprune": {
+        "correct": false,
+        "answer": "9",
+        "gold": 12,
+        "answer_prompt_tokens": 20714
+      },
+      "graph-scoped": {
+        "correct": true,
+        "answer": "12",
+        "gold": 12,
+        "answer_prompt_tokens": 861
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "11",
+        "gold": 12,
+        "answer_prompt_tokens": 429
+      },
+      "vector": {
+        "correct": false,
+        "answer": "K-03, K-05, K-06, K-07, K-08, K-10, K-12, K-13, K-14",
+        "gold": 12,
+        "answer_prompt_tokens": 881
+      }
+    },
+    "Q25": {
+      "graph-plain": {
+        "correct": false,
+        "answer": "K-03, K-04, K-13, K-14, K-15",
+        "gold": [
+          "K-01",
+          "K-02"
+        ],
+        "answer_prompt_tokens": 15484
+      },
+      "graph-scoped-noprune": {
+        "correct": true,
+        "answer": "K-01,K-02",
+        "gold": [
+          "K-01",
+          "K-02"
+        ],
+        "answer_prompt_tokens": 20780
+      },
+      "graph-scoped": {
+        "correct": true,
+        "answer": "K-01,K-02",
+        "gold": [
+          "K-01",
+          "K-02"
+        ],
+        "answer_prompt_tokens": 15982
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "K-04,K-07",
+        "gold": [
+          "K-01",
+          "K-02"
+        ],
+        "answer_prompt_tokens": 430
+      },
+      "vector": {
+        "correct": false,
+        "answer": "K-04",
+        "gold": [
+          "K-01",
+          "K-02"
+        ],
+        "answer_prompt_tokens": 1749
+      }
+    },
+    "Q26": {
+      "graph-plain": {
+        "correct": false,
+        "answer": "0",
+        "gold": 4,
+        "answer_prompt_tokens": 634
+      },
+      "graph-scoped-noprune": {
+        "correct": false,
+        "answer": "2",
+        "gold": 4,
+        "answer_prompt_tokens": 5320
+      },
+      "graph-scoped": {
+        "correct": false,
+        "answer": "3",
+        "gold": 4,
+        "answer_prompt_tokens": 665
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "0",
+        "gold": 4,
+        "answer_prompt_tokens": 434
+      },
+      "vector": {
+        "correct": false,
+        "answer": "0",
+        "gold": 4,
+        "answer_prompt_tokens": 1160
+      }
+    },
+    "Q27": {
+      "graph-plain": {
+        "correct": true,
+        "answer": "R-09",
+        "gold": "R-09",
+        "answer_prompt_tokens": 4171
+      },
+      "graph-scoped-noprune": {
+        "correct": true,
+        "answer": "R-09",
+        "gold": "R-09",
+        "answer_prompt_tokens": 19589
+      },
+      "graph-scoped": {
+        "correct": true,
+        "answer": "R-09",
+        "gold": "R-09",
+        "answer_prompt_tokens": 4107
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "R-07",
+        "gold": "R-09",
+        "answer_prompt_tokens": 422
+      },
+      "vector": {
+        "correct": false,
+        "answer": "R-12",
+        "gold": "R-09",
+        "answer_prompt_tokens": 1209
+      }
+    },
+    "Q28": {
+      "graph-plain": {
+        "correct": true,
+        "answer": "damaged_packaging",
+        "gold": "damaged_packaging",
+        "answer_prompt_tokens": 4876
+      },
+      "graph-scoped-noprune": {
+        "correct": true,
+        "answer": "damaged_packaging",
+        "gold": "damaged_packaging",
+        "answer_prompt_tokens": 19599
+      },
+      "graph-scoped": {
+        "correct": true,
+        "answer": "damaged_packaging",
+        "gold": "damaged_packaging",
+        "answer_prompt_tokens": 4085
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "Cold food",
+        "gold": "damaged_packaging",
+        "answer_prompt_tokens": 432
+      },
+      "vector": {
+        "correct": true,
+        "answer": "damaged_packaging",
+        "gold": "damaged_packaging",
+        "answer_prompt_tokens": 1239
+      }
+    },
+    "Q29": {
+      "graph-plain": {
+        "correct": false,
+        "answer": "None of the provided information specifies courier IDs or their availability status as of 2026-06-01",
+        "gold": [
+          "K-05",
+          "K-10",
+          "K-12",
+          "K-15"
+        ],
+        "answer_prompt_tokens": 146
+      },
+      "graph-scoped-noprune": {
+        "correct": true,
+        "answer": "K-15, K-05, K-10, K-12",
+        "gold": [
+          "K-05",
+          "K-10",
+          "K-12",
+          "K-15"
+        ],
+        "answer_prompt_tokens": 19597
+      },
+      "graph-scoped": {
+        "correct": false,
+        "answer": "None of the provided facts specify any couriers or their availability status",
+        "gold": [
+          "K-05",
+          "K-10",
+          "K-12",
+          "K-15"
+        ],
+        "answer_prompt_tokens": 175
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "K-01,K-03,K-05,K-07,K-09,K-11,K-13,K-15",
+        "gold": [
+          "K-05",
+          "K-10",
+          "K-12",
+          "K-15"
+        ],
+        "answer_prompt_tokens": 438
+      },
+      "vector": {
+        "correct": false,
+        "answer": "K-05",
+        "gold": [
+          "K-05",
+          "K-10",
+          "K-12",
+          "K-15"
+        ],
+        "answer_prompt_tokens": 1935
+      }
+    },
+    "Q30": {
+      "graph-plain": {
+        "correct": true,
+        "answer": "K-09",
+        "gold": "K-09",
+        "answer_prompt_tokens": 20842
+      },
+      "graph-scoped-noprune": {
+        "correct": true,
+        "answer": "K-09",
+        "gold": "K-09",
+        "answer_prompt_tokens": 19756
+      },
+      "graph-scoped": {
+        "correct": true,
+        "answer": "K-09",
+        "gold": "K-09",
+        "answer_prompt_tokens": 20492
+      },
+      "llm-only": {
+        "correct": false,
+        "answer": "K-01",
+        "gold": "K-09",
+        "answer_prompt_tokens": 427
+      },
+      "vector": {
+        "correct": true,
+        "answer": "K-09",
+        "gold": "K-09",
+        "answer_prompt_tokens": 677
+      }
+    }
+  }
+}

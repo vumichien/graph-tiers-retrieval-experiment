@@ -1,0 +1,535 @@
+{
+  "Q01": {
+    "plan": {
+      "seed_ids": [
+        "O-0002"
+      ],
+      "seed_types": [
+        "order"
+      ],
+      "hops": 1,
+      "include_types": [
+        "courier"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"O-0002\"], \"seed_types\": [\"order\"], \"hops\": 1, \"include_types\": [\"courier\"]}\n```",
+    "plan_prompt_tokens": 232,
+    "plan_completion_tokens": 39
+  },
+  "Q02": {
+    "plan": {
+      "seed_ids": [
+        "D-008"
+      ],
+      "seed_types": [
+        "dish"
+      ],
+      "hops": 1,
+      "include_types": [
+        "restaurant"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"D-008\"], \"seed_types\": [\"dish\"], \"hops\": 1, \"include_types\": [\"restaurant\"]}\n```",
+    "plan_prompt_tokens": 231,
+    "plan_completion_tokens": 37
+  },
+  "Q03": {
+    "plan": {
+      "seed_ids": [
+        "O-0059"
+      ],
+      "seed_types": [
+        "order"
+      ],
+      "hops": 1,
+      "include_types": []
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\"seed_ids\": [\"O-0059\"], \"seed_types\": [\"order\"], \"hops\": 1, \"include_types\": []}",
+    "plan_prompt_tokens": 233,
+    "plan_completion_tokens": 33
+  },
+  "Q04": {
+    "plan": {
+      "seed_ids": [
+        "CP-004"
+      ],
+      "seed_types": [
+        "complaint"
+      ],
+      "hops": 1,
+      "include_types": [
+        "customer"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"CP-004\"], \"seed_types\": [\"complaint\"], \"hops\": 1, \"include_types\": [\"customer\"]}\n```",
+    "plan_prompt_tokens": 231,
+    "plan_completion_tokens": 38
+  },
+  "Q05": {
+    "plan": {
+      "seed_ids": [
+        "O-0002"
+      ],
+      "seed_types": [
+        "order"
+      ],
+      "hops": 1,
+      "include_types": [
+        "order"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"O-0002\"], \"seed_types\": [\"order\"], \"hops\": 1, \"include_types\": [\"order\"]}\n```",
+    "plan_prompt_tokens": 233,
+    "plan_completion_tokens": 38
+  },
+  "Q06": {
+    "plan": {
+      "seed_ids": [
+        "CP-001"
+      ],
+      "seed_types": [
+        "complaint"
+      ],
+      "hops": 2,
+      "include_types": [
+        "order",
+        "courier"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"CP-001\"], \"seed_types\": [\"complaint\"], \"hops\": 2, \"include_types\": [\"order\", \"courier\"]}\n```",
+    "plan_prompt_tokens": 236,
+    "plan_completion_tokens": 42
+  },
+  "Q07": {
+    "plan": {
+      "seed_ids": [
+        "O-0014"
+      ],
+      "seed_types": [
+        "order"
+      ],
+      "hops": 3,
+      "include_types": [
+        "courier",
+        "restaurant"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"O-0014\"], \"seed_types\": [\"order\"], \"hops\": 3, \"include_types\": [\"courier\", \"restaurant\"]}\n```",
+    "plan_prompt_tokens": 244,
+    "plan_completion_tokens": 42
+  },
+  "Q08": {
+    "plan": {
+      "seed_ids": [
+        "R-03"
+      ],
+      "seed_types": [
+        "restaurant"
+      ],
+      "hops": 2,
+      "include_types": [
+        "customer",
+        "complaint"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\n  \"seed_ids\": [\"R-03\"],\n  \"seed_types\": [\"restaurant\"],\n  \"hops\": 2,\n  \"include_types\": [\"customer\", \"complaint\"]\n}\n```",
+    "plan_prompt_tokens": 235,
+    "plan_completion_tokens": 46
+  },
+  "Q09": {
+    "plan": {
+      "seed_ids": [
+        "C-001"
+      ],
+      "seed_types": [
+        "customer"
+      ],
+      "hops": 2,
+      "include_types": [
+        "restaurant"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"C-001\"], \"seed_types\": [\"customer\"], \"hops\": 2, \"include_types\": [\"restaurant\"]}\n```",
+    "plan_prompt_tokens": 235,
+    "plan_completion_tokens": 37
+  },
+  "Q10": {
+    "plan": {
+      "seed_ids": [
+        "C-001"
+      ],
+      "seed_types": [
+        "customer"
+      ],
+      "hops": 3,
+      "include_types": [
+        "courier"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\n  \"seed_ids\": [\"C-001\"],\n  \"seed_types\": [\"customer\"],\n  \"hops\": 3,\n  \"include_types\": [\"courier\"]\n}\n```",
+    "plan_prompt_tokens": 239,
+    "plan_completion_tokens": 44
+  },
+  "Q11": {
+    "plan": {
+      "seed_ids": [
+        "K-03"
+      ],
+      "seed_types": [
+        "courier"
+      ],
+      "hops": 2,
+      "include_types": [
+        "order",
+        "courier"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\"seed_ids\": [\"K-03\"], \"seed_types\": [\"courier\"], \"hops\": 2, \"include_types\": [\"order\", \"courier\"]}",
+    "plan_prompt_tokens": 252,
+    "plan_completion_tokens": 37
+  },
+  "Q12": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "restaurant"
+      ],
+      "hops": 3,
+      "include_types": [
+        "complaint",
+        "order",
+        "courier"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\n  \"seed_ids\": [],\n  \"seed_types\": [\"restaurant\"],\n  \"hops\": 3,\n  \"include_types\": [\"complaint\", \"order\", \"courier\"]\n}",
+    "plan_prompt_tokens": 238,
+    "plan_completion_tokens": 41
+  },
+  "Q13": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "restaurant"
+      ],
+      "hops": 2,
+      "include_types": [
+        "complaint"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [], \"seed_types\": [\"restaurant\"], \"hops\": 2, \"include_types\": [\"complaint\"]}\n```",
+    "plan_prompt_tokens": 232,
+    "plan_completion_tokens": 32
+  },
+  "Q14": {
+    "plan": {
+      "seed_ids": [
+        "R-04"
+      ],
+      "seed_types": [
+        "restaurant"
+      ],
+      "hops": 3,
+      "include_types": [
+        "order",
+        "complaint",
+        "policy"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\n  \"seed_ids\": [\"R-04\"],\n  \"seed_types\": [\"restaurant\"],\n  \"hops\": 3,\n  \"include_types\": [\"order\", \"complaint\", \"policy\"]\n}",
+    "plan_prompt_tokens": 237,
+    "plan_completion_tokens": 45
+  },
+  "Q15": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "courier"
+      ],
+      "hops": 3,
+      "include_types": [
+        "courier",
+        "order",
+        "restaurant",
+        "dish"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\n  \"seed_ids\": [],\n  \"seed_types\": [\"courier\"],\n  \"hops\": 3,\n  \"include_types\": [\"courier\", \"order\", \"restaurant\", \"dish\"]\n}\n```",
+    "plan_prompt_tokens": 239,
+    "plan_completion_tokens": 48
+  },
+  "Q16": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "complaint"
+      ],
+      "hops": 3,
+      "include_types": [
+        "policy"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [], \"seed_types\": [\"complaint\"], \"hops\": 3, \"include_types\": [\"policy\"]}\n```",
+    "plan_prompt_tokens": 250,
+    "plan_completion_tokens": 32
+  },
+  "Q17": {
+    "plan": {
+      "seed_ids": [
+        "R-01"
+      ],
+      "seed_types": [],
+      "hops": 2,
+      "include_types": [
+        "complaint"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"R-01\"], \"seed_types\": [], \"hops\": 2, \"include_types\": [\"complaint\"]}\n```",
+    "plan_prompt_tokens": 257,
+    "plan_completion_tokens": 35
+  },
+  "Q18": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "courier"
+      ],
+      "hops": 2,
+      "include_types": [
+        "courier",
+        "policy",
+        "complaint"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\n  \"seed_ids\": [],\n  \"seed_types\": [\"courier\"],\n  \"hops\": 2,\n  \"include_types\": [\"courier\", \"policy\", \"complaint\"]\n}",
+    "plan_prompt_tokens": 243,
+    "plan_completion_tokens": 42
+  },
+  "Q19": {
+    "plan": {
+      "seed_ids": [
+        "R-01"
+      ],
+      "seed_types": [
+        "restaurant"
+      ],
+      "hops": 3,
+      "include_types": [
+        "courier",
+        "order",
+        "restaurant"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\n  \"seed_ids\": [\"R-01\"],\n  \"seed_types\": [\"restaurant\"],\n  \"hops\": 3,\n  \"include_types\": [\"courier\", \"order\", \"restaurant\"]\n}\n```",
+    "plan_prompt_tokens": 267,
+    "plan_completion_tokens": 49
+  },
+  "Q20": {
+    "plan": {
+      "seed_ids": [
+        "CP-003"
+      ],
+      "seed_types": [],
+      "hops": 2,
+      "include_types": [
+        "complaint",
+        "policy"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"CP-003\"], \"seed_types\": [], \"hops\": 2, \"include_types\": [\"complaint\", \"policy\"]}\n```",
+    "plan_prompt_tokens": 253,
+    "plan_completion_tokens": 39
+  },
+  "Q21": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "complaint"
+      ],
+      "hops": 3,
+      "include_types": [
+        "policy"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\n  \"seed_ids\": [],\n  \"seed_types\": [\"complaint\"],\n  \"hops\": 3,\n  \"include_types\": [\"policy\"]\n}",
+    "plan_prompt_tokens": 248,
+    "plan_completion_tokens": 34
+  },
+  "Q22": {
+    "plan": {
+      "seed_ids": [
+        "CP-002"
+      ],
+      "seed_types": [],
+      "hops": 2,
+      "include_types": [
+        "complaint",
+        "policy"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"CP-002\"], \"seed_types\": [], \"hops\": 2, \"include_types\": [\"complaint\", \"policy\"]}\n```",
+    "plan_prompt_tokens": 239,
+    "plan_completion_tokens": 39
+  },
+  "Q23": {
+    "plan": {
+      "seed_ids": [
+        "K-04"
+      ],
+      "seed_types": [
+        "courier"
+      ],
+      "hops": 1,
+      "include_types": []
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\"seed_ids\": [\"K-04\"], \"seed_types\": [\"courier\"], \"hops\": 1, \"include_types\": []}",
+    "plan_prompt_tokens": 242,
+    "plan_completion_tokens": 32
+  },
+  "Q24": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "courier"
+      ],
+      "hops": 1,
+      "include_types": [
+        "courier"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\n  \"seed_ids\": [],\n  \"seed_types\": [\"courier\"],\n  \"hops\": 1,\n  \"include_types\": [\"courier\"]\n}",
+    "plan_prompt_tokens": 252,
+    "plan_completion_tokens": 35
+  },
+  "Q25": {
+    "plan": {
+      "seed_ids": [
+        "R-03"
+      ],
+      "seed_types": [
+        "restaurant"
+      ],
+      "hops": 3,
+      "include_types": [
+        "courier",
+        "order",
+        "restaurant"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\n  \"seed_ids\": [\"R-03\"],\n  \"seed_types\": [\"restaurant\"],\n  \"hops\": 3,\n  \"include_types\": [\"courier\", \"order\", \"restaurant\"]\n}\n```",
+    "plan_prompt_tokens": 253,
+    "plan_completion_tokens": 49
+  },
+  "Q26": {
+    "plan": {
+      "seed_ids": [
+        "K-08"
+      ],
+      "seed_types": [
+        "courier"
+      ],
+      "hops": 2,
+      "include_types": [
+        "complaint"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [\"K-08\"], \"seed_types\": [\"courier\"], \"hops\": 2, \"include_types\": [\"complaint\"]}\n```",
+    "plan_prompt_tokens": 257,
+    "plan_completion_tokens": 38
+  },
+  "Q27": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "complaint"
+      ],
+      "hops": 2,
+      "include_types": [
+        "complaint",
+        "restaurant"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\n  \"seed_ids\": [],\n  \"seed_types\": [\"complaint\"],\n  \"hops\": 2,\n  \"include_types\": [\"complaint\", \"restaurant\"]\n}\n```",
+    "plan_prompt_tokens": 245,
+    "plan_completion_tokens": 42
+  },
+  "Q28": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "complaint"
+      ],
+      "hops": 2,
+      "include_types": [
+        "policy"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\"seed_ids\": [], \"seed_types\": [\"complaint\"], \"hops\": 2, \"include_types\": [\"policy\"]}\n```",
+    "plan_prompt_tokens": 255,
+    "plan_completion_tokens": 32
+  },
+  "Q29": {
+    "plan": {
+      "seed_ids": [
+        "R-04"
+      ],
+      "seed_types": [
+        "restaurant"
+      ],
+      "hops": 3,
+      "include_types": [
+        "courier"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "```json\n{\n  \"seed_ids\": [\"R-04\"],\n  \"seed_types\": [\"restaurant\"],\n  \"hops\": 3,\n  \"include_types\": [\"courier\"]\n}\n```",
+    "plan_prompt_tokens": 261,
+    "plan_completion_tokens": 43
+  },
+  "Q30": {
+    "plan": {
+      "seed_ids": [],
+      "seed_types": [
+        "policy"
+      ],
+      "hops": 3,
+      "include_types": [
+        "courier",
+        "complaint",
+        "order",
+        "policy"
+      ]
+    },
+    "plan_fallback": false,
+    "plan_raw": "{\n  \"seed_ids\": [],\n  \"seed_types\": [\"policy\"],\n  \"hops\": 3,\n  \"include_types\": [\"courier\", \"complaint\", \"order\", \"policy\"]\n}",
+    "plan_prompt_tokens": 250,
+    "plan_completion_tokens": 44
+  }
+}

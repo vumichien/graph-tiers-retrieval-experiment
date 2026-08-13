@@ -1,0 +1,272 @@
+[
+  {
+    "id": "Q01",
+    "type": "hop1",
+    "question": "Which courier delivered order O-0002? Answer with the courier id.",
+    "gold": "K-03",
+    "answer_kind": "id",
+    "gold_note": "order.courier_id"
+  },
+  {
+    "id": "Q02",
+    "type": "hop1",
+    "question": "Which restaurant sells dish D-008? Answer with the restaurant id.",
+    "gold": "R-02",
+    "answer_kind": "id",
+    "gold_note": "dish.restaurant_id"
+  },
+  {
+    "id": "Q03",
+    "type": "hop1",
+    "question": "What is the status of order O-0059? Answer with one word.",
+    "gold": "refunded",
+    "answer_kind": "text",
+    "gold_note": "order.status"
+  },
+  {
+    "id": "Q04",
+    "type": "hop1",
+    "question": "Which customer filed complaint CP-004? Answer with the customer id.",
+    "gold": "C-002",
+    "answer_kind": "id",
+    "gold_note": "complaint.customer_id"
+  },
+  {
+    "id": "Q05",
+    "type": "hop1",
+    "question": "How many minutes late was order O-0002? Answer with a number.",
+    "gold": 35,
+    "answer_kind": "number",
+    "gold_note": "order.late_minutes"
+  },
+  {
+    "id": "Q06",
+    "type": "multihop",
+    "question": "Which courier delivered the order that complaint CP-001 is about? Answer with the courier id.",
+    "gold": "K-08",
+    "answer_kind": "id",
+    "gold_note": "complaint -> order -> courier"
+  },
+  {
+    "id": "Q07",
+    "type": "multihop",
+    "question": "Take the courier who delivered order O-0014. Which restaurant have they delivered the most orders for? Answer with the restaurant id.",
+    "gold": "R-06",
+    "answer_kind": "id",
+    "gold_note": "order -> courier -> orders -> argmax restaurant"
+  },
+  {
+    "id": "Q08",
+    "type": "multihop",
+    "question": "Which customers have filed a complaint about R-03? Answer with customer ids separated by commas.",
+    "gold": [
+      "C-008",
+      "C-024"
+    ],
+    "answer_kind": "id_list",
+    "gold_note": "restaurant -> complaints -> customers"
+  },
+  {
+    "id": "Q09",
+    "type": "multihop",
+    "question": "Which restaurants has customer C-001 ordered from? Answer with restaurant ids separated by commas.",
+    "gold": [
+      "R-02",
+      "R-05"
+    ],
+    "answer_kind": "id_list",
+    "gold_note": "customer -> orders -> restaurants"
+  },
+  {
+    "id": "Q10",
+    "type": "multihop",
+    "question": "Which couriers delivered the orders that customer C-001 complained about? Answer with courier ids separated by commas.",
+    "gold": [
+      "K-03"
+    ],
+    "answer_kind": "id_list",
+    "gold_note": "customer -> complaints -> couriers"
+  },
+  {
+    "id": "Q11",
+    "type": "aggregate",
+    "question": "How many late deliveries does courier K-03 have? An order is late when late_minutes is greater than 15 and the order was not cancelled. Answer with a number.",
+    "gold": 7,
+    "answer_kind": "number",
+    "gold_note": "count orders where courier=K, is_late"
+  },
+  {
+    "id": "Q12",
+    "type": "aggregate",
+    "question": "Among restaurants that have more than one complaint, which courier has the most late deliveries? Answer with the courier id.",
+    "gold": "K-01",
+    "answer_kind": "id",
+    "gold_note": "restaurants with >1 complaint -> late orders -> argmax courier"
+  },
+  {
+    "id": "Q13",
+    "type": "aggregate",
+    "question": "How many restaurants have more than 2 complaints in total? Answer with a number.",
+    "gold": 7,
+    "answer_kind": "number",
+    "gold_note": "count restaurants with complaint count > 2"
+  },
+  {
+    "id": "Q14",
+    "type": "aggregate",
+    "question": "What is the total JPY value of refunded orders at restaurant R-04? Answer with a number.",
+    "gold": 4060,
+    "answer_kind": "number",
+    "gold_note": "sum total_jpy where restaurant, status=refunded"
+  },
+  {
+    "id": "Q15",
+    "type": "aggregate",
+    "question": "How many distinct couriers have at least one late delivery at a restaurant in Kita district? Answer with a number.",
+    "gold": 6,
+    "answer_kind": "number",
+    "gold_note": "distinct couriers with late order at Kita restaurants"
+  },
+  {
+    "id": "Q16",
+    "type": "state",
+    "question": "Which refund policy is currently in effect for missing_item complaints, as of the reference time 2026-06-01? Answer with the policy id.",
+    "gold": "POL-MISSING-V2",
+    "answer_kind": "id",
+    "gold_note": "policy valid_from <= AS_OF < valid_to"
+  },
+  {
+    "id": "Q17",
+    "type": "state",
+    "question": "How many complaints about restaurant R-01 are still open as of 2026-06-01? A complaint is open when it has no resolution date. Answer with a number.",
+    "gold": 3,
+    "answer_kind": "number",
+    "gold_note": "count complaints where restaurant, resolved_at is null at AS_OF"
+  },
+  {
+    "id": "Q18",
+    "type": "state",
+    "question": "Which couriers are currently suspended as of 2026-06-01? Answer with courier ids separated by commas.",
+    "gold": [
+      "K-01",
+      "K-02",
+      "K-09"
+    ],
+    "answer_kind": "id_list",
+    "gold_note": "suspension events active at AS_OF"
+  },
+  {
+    "id": "Q19",
+    "type": "state",
+    "question": "Among the couriers who have delivered orders for restaurant R-01, which ones are currently able to take a delivery (that is, not suspended as of 2026-06-01)? Answer with courier ids separated by commas.",
+    "gold": [
+      "K-03",
+      "K-04",
+      "K-05",
+      "K-10",
+      "K-11",
+      "K-12",
+      "K-13",
+      "K-14",
+      "K-15"
+    ],
+    "answer_kind": "id_list",
+    "gold_note": "restaurant -> couriers, minus suspended at AS_OF"
+  },
+  {
+    "id": "Q20",
+    "type": "state",
+    "question": "Under the refund policy currently in effect as of 2026-06-01, which policy applies to complaint CP-003? Answer with the policy id.",
+    "gold": "POL-LATE-V2",
+    "answer_kind": "id",
+    "gold_note": "complaint.reason -> policy valid at AS_OF"
+  },
+  {
+    "id": "Q21",
+    "type": "state",
+    "question": "Which refund policy version for late_delivery complaints is no longer in effect as of 2026-06-01? Answer with the policy id.",
+    "gold": "POL-LATE-V1",
+    "answer_kind": "id",
+    "gold_note": "policy with valid_to <= AS_OF"
+  },
+  {
+    "id": "Q22",
+    "type": "state",
+    "question": "Which refund policy was in effect on the day complaint CP-002 was opened? Answer with the policy id.",
+    "gold": "POL-MISSING-V1",
+    "answer_kind": "id",
+    "gold_note": "policy valid at complaint.opened_at, not at AS_OF"
+  },
+  {
+    "id": "Q23",
+    "type": "state",
+    "question": "Is courier K-04 currently suspended as of 2026-06-01? Answer yes or no.",
+    "gold": "no",
+    "answer_kind": "text",
+    "gold_note": "suspension exists but valid_to <= AS_OF"
+  },
+  {
+    "id": "Q24",
+    "type": "state",
+    "question": "How many couriers are currently able to take a delivery (that is, not suspended) as of 2026-06-01? Answer with a number.",
+    "gold": 12,
+    "answer_kind": "number",
+    "gold_note": "courier count minus suspensions active at AS_OF"
+  },
+  {
+    "id": "Q25",
+    "type": "state",
+    "question": "Which couriers who have delivered orders for restaurant R-03 are currently suspended as of 2026-06-01? Answer with courier ids separated by commas.",
+    "gold": [
+      "K-01",
+      "K-02"
+    ],
+    "answer_kind": "id_list",
+    "gold_note": "restaurant -> couriers, intersect suspended at AS_OF"
+  },
+  {
+    "id": "Q26",
+    "type": "state",
+    "question": "How many complaints about courier K-08 are still open as of 2026-06-01? A complaint is open when it has no resolution date. Answer with a number.",
+    "gold": 4,
+    "answer_kind": "number",
+    "gold_note": "count open complaints where courier at AS_OF"
+  },
+  {
+    "id": "Q27",
+    "type": "state",
+    "question": "Which restaurant has the most complaints that are still open as of 2026-06-01? Answer with the restaurant id.",
+    "gold": "R-09",
+    "answer_kind": "id",
+    "gold_note": "argmax open complaints per restaurant at AS_OF"
+  },
+  {
+    "id": "Q28",
+    "type": "state",
+    "question": "Which complaint reason is still governed by its first refund policy version as of 2026-06-01, because that policy has never been superseded? Answer with the reason.",
+    "gold": "damaged_packaging",
+    "answer_kind": "text",
+    "gold_note": "reason with exactly one policy version, valid_to null"
+  },
+  {
+    "id": "Q29",
+    "type": "state",
+    "question": "Among the couriers who have delivered orders for restaurant R-04, which ones are currently able to take a delivery as of 2026-06-01? Answer with courier ids separated by commas.",
+    "gold": [
+      "K-05",
+      "K-10",
+      "K-12",
+      "K-15"
+    ],
+    "answer_kind": "id_list",
+    "gold_note": "restaurant -> couriers, minus suspended at AS_OF"
+  },
+  {
+    "id": "Q30",
+    "type": "state",
+    "question": "Of the suspensions that are still in force as of 2026-06-01, which one started most recently? Answer with the courier id.",
+    "gold": "K-09",
+    "answer_kind": "id",
+    "gold_note": "argmax valid_from among suspensions active at AS_OF"
+  }
+]

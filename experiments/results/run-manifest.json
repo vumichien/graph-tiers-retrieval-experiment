@@ -1,0 +1,21 @@
+{
+  "llm_model": "coder",
+  "llm_base_url": "http://127.0.0.1:8001/v1",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "temperature": 0.0,
+  "seed": 20260812,
+  "vector_k": 14,
+  "graph_node_limit": 160,
+  "max_answer_tokens": 120,
+  "as_of": "2026-06-01T12:00:00",
+  "dataset_seed": 20260812,
+  "n_questions": 20,
+  "conditions": [
+    "llm-only",
+    "vector",
+    "graph-plain",
+    "graph-scoped",
+    "graph-scoped-noprune"
+  ],
+  "note": "graph-plain and graph-scoped share one cached query plan per question (results/plans.json); they differ only in fact scoping. graph-scoped-noprune reuses the same plans with include_types ignored."
+}

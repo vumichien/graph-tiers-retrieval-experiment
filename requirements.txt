@@ -1,0 +1,9 @@
+# Core harness: dataset generation, graph traversal, scoring.
+networkx>=3.0
+numpy>=1.24
+requests>=2.31
+
+# Only needed for the `vector` condition, which embeds the document corpus.
+# Skip these if you are re-scoring the committed raw outputs or running only
+# the llm-only / graph-* conditions.
+sentence-transformers>=2.2
